@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+build
+.env
+.env.*
+!.env.example
+storage
+backups
+.shots
+*.zip
+next-env.d.ts
+*.tsbuildinfo
